@@ -1,6 +1,6 @@
 # Install Wave Studio 3.0.1 Lite
 
-[Choose a download](README.md) · [Release files](https://github.com/syick22/Wave-Studio-Releases/releases/tag/v3.0.1) · [Verify your download](#verify-your-download)
+[Choose a download](README.md) · [Release files](https://github.com/syick22/Wave-Studio-Releases/releases/tag/v3.0.1) · [Verify your download](#verify-your-download) · [Illustrated user guide](GUIDE.md)
 
 ## Windows 10 or 11 · x64
 
@@ -39,7 +39,7 @@ Click the gear icon to open **Settings**. The interface, transcript, and summary
 
 Open a project and click **Add files**. Select one or two minutes of audio or video. Under **Options**, check **Speaker count** and turn on **Conversation summary** if you want a summary. Click **Transcribe**.
 
-- **Automatic engine selection.** Start with **Auto** if you are unsure of the language. On a fresh system, Whisper Turbo may need about 1.62 GB. Russian speech may require another 225 MB for GigaAM v3. Other features can download additional models.
+- **Automatic engine selection.** Start with **Automatic** if you are unsure of the language. On a fresh system, Whisper Turbo may need about 1.62 GB. Russian speech may require another 225 MB for GigaAM v3. Other features can download additional models.
 - **Smallest test for Russian speech.** Choose GigaAM v3, one speaker, and **Original language** for the transcript. Disable word and voice review, speaker names, video analysis, the dictionary, multilingual input, speech coherence checks, and summaries. If the first pass succeeds, only GigaAM is needed.
 - **Full review.** Try a two-speaker recording with automatic engine selection and summaries enabled. Confirm the names, edit one line in **Result → Transcript editor**, save, and reopen the project. Once the queue is transcribed, check **Result → Open summary**.
 
