@@ -1,37 +1,38 @@
-![Wave Studio Lite • Windows x64 и Apple Silicon](assets/wave-studio-lite.png)
+![Wave Studio Lite for Windows and Apple Silicon](assets/wave-studio-lite.png)
 
 # Wave Studio 3.0.1 Lite
 
-Превратите запись интервью, встречи или подкаста в текст с именами и таймкодами. В Wave можно перейти от реплики к звуку, исправить спорное слово и собрать конспект. Обработка идёт на вашем компьютере.
+Turn interviews, meetings, and podcasts into searchable transcripts with speaker names and timestamps. Jump from a line of text to the original audio, fix a word or a speaker label, then generate a summary. Wave processes your recordings on your computer.
 
-## Скачать
+## Download
 
-| Платформа | Требования | Дистрибутив |
+| Platform | Requirements | Download |
 | --- | --- | --- |
-| **Windows** | Windows 10 или 11 · x64 · Edge WebView2 | **[Скачать EXE · 142 МБ](https://github.com/syick22/Wave-Studio-Releases/releases/download/v3.0.1/WaveStudio-3.0.1-Lite-Setup.exe)** |
-| **Mac · Preview** | Apple Silicon M1 и новее · macOS 14+ | **[Скачать ZIP · 136 МБ](https://github.com/syick22/Wave-Studio-Releases/releases/download/v3.0.1/WaveStudio-3.0.1-Lite-AppleSilicon.zip)** |
+| **Windows** | Windows 10 or 11 · x64 · Edge WebView2 | **[Windows installer · 142 MB](https://github.com/syick22/Wave-Studio-Releases/releases/download/v3.0.1/WaveStudio-3.0.1-Lite-Setup.exe)** |
+| **Mac Preview** | Apple Silicon M1 or later · macOS 14+ | **[Mac app · 136 MB](https://github.com/syick22/Wave-Studio-Releases/releases/download/v3.0.1/WaveStudio-3.0.1-Lite-AppleSilicon.zip)** |
 
-[Все файлы релиза](https://github.com/syick22/Wave-Studio-Releases/releases/tag/v3.0.1) · [Установка и проверка файлов](INSTALL-RU.md) · [История версий](https://github.com/syick22/Wave-Studio-Releases/releases)
+[Installation guide and checksums](INSTALL.md) · [Release notes](https://github.com/syick22/Wave-Studio-Releases/releases/tag/v3.0.1) · [All releases](https://github.com/syick22/Wave-Studio-Releases/releases)
 
-**Для старта достаточно одного файла из таблицы.** При первом использовании Wave скачает выбранные модели и сохранит их для следующих записей. Размеры в таблице указаны без моделей и дополнительных библиотек.
+**Choose one download.** Lite downloads models when you first use a feature and keeps them for future recordings. The sizes above exclude models and optional acceleration libraries.
 
-## Первый запуск
+### Install
 
-**Windows** · Запустите установщик. Для обновления закройте Wave и выберите прежнюю папку установки. Если у вас NVIDIA, установщик предложит CUDA. На чистой системе это до 2,22 ГБ дополнительных загрузок. Можно установить версию для CPU.
+- **Windows** — Run the EXE. To update, close Wave and choose your existing installation folder. You can use the CPU or enable CUDA on a compatible NVIDIA GPU. CUDA may download up to 2.22 GB on a new installation.
+- **Mac Preview** — Open the ZIP in Finder and drag **Wave Studio.app** to **Applications**. The package passed static checks. Testing on a physical Mac is still pending.
 
-**Mac** · Распакуйте ZIP в Finder. Перенесите **Wave Studio.app** в «Программы». Для проверки подойдёт короткая запись. Сборка прошла статическую проверку, запуск на физическом Mac ещё предстоит.
+### Try your first recording
 
-## От записи до конспекта
+> **Choose your output language first.** Transcripts and summaries default to Russian, even when the interface is in English. In **Settings → Export**, set **Transcript** and **Summary** to **Original language** or **English**, then click **Save**.
 
-1. **Добавьте файлы.** Создайте проект или продолжите прежнюю очередь. Язык интерфейса можно изменить в **Settings → Interface language**.
-2. **Запустите распознавание.** Для первой проверки оставьте автоматический выбор движка. В зависимости от записи Wave использует Whisper или GigaAM v3.
-3. **Проверьте говорящих.** Послушайте фрагменты, подтвердите имена и поправьте спорные места. На записях с независимыми дорожками Wave может обработать голоса раздельно.
-4. **Заберите результат.** Вкладка «Результат» открывает редактор, текст, субтитры и конспект. Если конспекты включены, они создаются после распознавания очереди.
+1. **Add a file.** Open a project and click **Add files**. Choose a short audio or video recording.
+2. **Transcribe.** Leave the speech engine on **Auto** and click **Transcribe**. Wave can use Whisper or GigaAM v3. When speakers have independent audio tracks, Wave can process them separately and align their turns by time.
+3. **Review the conversation.** Select a recording in **Queue** and open **Result → Transcript editor**. Play a clip to check a speaker’s name or correct a line. Changes carry over to other projects that use the same recording.
+4. **Read the summary.** If you enabled **Options → Conversation summary**, Wave generates summaries after it finishes transcribing the queue. Select the recording and choose **Result → Open summary**.
 
-| Формат | Для чего пригодится |
+| Export | Use it to |
 | --- | --- |
-| **TXT** | Читать и редактировать разговор |
-| **SRT** | Добавить субтитры в видеоредактор |
-| **JSON** | Вернуться к разметке реплик и времени в Wave |
+| **TXT** | Read or edit the transcript |
+| **SRT** | Add timed subtitles to a video |
+| **JSON** | Reopen the recording’s speaker labels and timestamps in Wave |
 
-> **Закрытый канал распространения.** Для скачивания войдите в аккаунт GitHub с доступом к этому репозиторию. Автоматические архивы GitHub с подписью *Source code* содержат материалы страницы. Для установки выбирайте EXE или ZIP с названием WaveStudio.
+> **Private downloads** require a GitHub account with access to this repository. The automatic *Source code* archives contain the release page and documentation. Choose the WaveStudio EXE or ZIP above to install the app.
