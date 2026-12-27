@@ -37,4 +37,4 @@ Turn interviews, meetings, and podcasts into searchable transcripts with speaker
 | **SRT** | Add timed subtitles to a video |
 | **JSON** | Reopen the recording’s speaker labels and timestamps in Wave |
 
-> **Private downloads** require a GitHub account with access to this repository. The automatic *Source code* archives contain the release page and documentation. Choose the WaveStudio EXE or ZIP above to install the app.
+> **Downloading from Releases?** Choose the WaveStudio EXE for Windows or the AppleSilicon ZIP for Mac. GitHub’s automatic *Source code* archives contain only the release page, documentation, and illustrations.

@@ -47,7 +47,7 @@ If a model download stops, reconnect and retry the task. Wave stores downloaded 
 
 ## Verify your download
 
-Run the command for your platform in the folder containing the downloaded file. Compare the SHA-256 value with the table or the matching `.sha256` file on the release page. If the values differ, download a fresh copy from the private release before opening it.
+Run the command for your platform in the folder containing the downloaded file. Compare the SHA-256 value with the table or the matching `.sha256` file on the release page. If the values differ, discard the download and get a fresh copy from the [official release](https://github.com/syick22/Wave-Studio-Releases/releases/tag/v3.0.1).
 
 **Windows · PowerShell**
 
